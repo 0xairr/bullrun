@@ -2,13 +2,25 @@
 // Source: Etherscan V2 — Auto-refreshed every 6h via GitHub Actions
 // Whale threshold: 100,000 INX | Last 24h window
 
-const WHALE_LAST_UPDATED      = "December 18, 2026 at 05:15 PM UTC";
+const WHALE_LAST_UPDATED      = "December 18, 2026 at 09:30 PM UTC";
 const WHALE_THRESHOLD         = 100000;
-const WHALE_TRANSFERS_SCANNED = 204;
-const WHALE_TOTAL_VOLUME      = 93521389;
+const WHALE_TRANSFERS_SCANNED = 207;
+const WHALE_TOTAL_VOLUME      = 98826346;
 const WHALE_BIGGEST_SINGLE    = 20000000;
 
 const WHALE_TRANSFERS = [
+    { hash: "0xdc5d9a5e1afe98ed5724edab8a1dffb832cee4421b02a7967655f99f9a9988e7", ts: 1797621851, from: "0x0dcfbef3099ee33265f8dd7f21ac7f72db9dc995", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 164605, block: 26659307, type: "sell" },
+    { hash: "0xc9aea6418429df0339e0ed5fb7b464771985d7b070b9f4e1ceb357c0da3e430a", ts: 1797618515, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x95ef63fe9acc3e0bd5a44f4cd878ba730d93365f", amount: 165153, block: 26659030, type: "buy" },
+    { hash: "0xde2471dbbad3a526a236da77c1ac5cbe48127179eb5db4085b090c0f45818d1e", ts: 1797618515, from: "0x1f2f10d1c40777ae1da742455c65828ff36df387", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 116548, block: 26659030, type: "sell" },
+    { hash: "0xde2471dbbad3a526a236da77c1ac5cbe48127179eb5db4085b090c0f45818d1e", ts: 1797618515, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x1f2f10d1c40777ae1da742455c65828ff36df387", amount: 116548, block: 26659030, type: "buy" },
+    { hash: "0xb61c8af945913693f498925a44ee81f4774e439376b9b17c9096715a2dfe4784", ts: 1797617951, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", amount: 165705, block: 26658983, type: "buy" },
+    { hash: "0xcfa6df6bba743ee5216a8d93e8d3f872a8e9f74e0f65d528c919c2d945dec7c6", ts: 1797615923, from: "0x57abcb90e4282d2db993fd2c7503870bf39376c6", to: "0x4c654d89e95a3fc24d9dd51f4dc85c0cdc5761e2", amount: 1233659, block: 26658814, type: "transfer" },
+    { hash: "0x11dc91c458ef59d78a87a1da519f46b7d4c4f85837aaad44e3ff989b78bd0b3f", ts: 1797615755, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x51c72848c68a965f66fa7a88855f9f7784502a7f", amount: 247209, block: 26658800, type: "buy" },
+    { hash: "0x178839e0cd0d2fa482b6a12f307d65e9d10ef0aaa98fec3d662e12c16295721b", ts: 1797615755, from: "0x5539000cd2838f1e6d58b2cf66dc6a7194555910", to: "0x57abcb90e4282d2db993fd2c7503870bf39376c6", amount: 1233659, block: 26658800, type: "transfer" },
+    { hash: "0x178839e0cd0d2fa482b6a12f307d65e9d10ef0aaa98fec3d662e12c16295721b", ts: 1797615755, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x5539000cd2838f1e6d58b2cf66dc6a7194555910", amount: 1233659, block: 26658800, type: "buy" },
+    { hash: "0x8e80c4ab84178ac61d6a1967bf0e84c8e0c62de2e322262b4de139f54a271a9d", ts: 1797615755, from: "0xb414c5ccaff22961556369cdc39a740cb8040e26", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 1418644, block: 26658800, type: "sell" },
+    { hash: "0x7ba022fd7e26368e4aec6e79d62b00bf9e692dfbfe0a023b76d695d7a8021d49", ts: 1797615659, from: "0x8ed880099dd748f2995e07b6dec87f8c6932c558", to: "0xb414c5ccaff22961556369cdc39a740cb8040e26", amount: 1080822, block: 26658792, type: "transfer" },
+    { hash: "0x9f6e10141595f429cb3e257d38845d819808aafa5f78d5a7b22cb4d69897ae4a", ts: 1797615455, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", amount: 167507, block: 26658775, type: "buy" },
     { hash: "0x90209cd3141efd78b8632915ec2a6616db9540a0af327ea6b4f84a3d79362fbf", ts: 1797611435, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", amount: 167840, block: 26658440, type: "buy" },
     { hash: "0xd6a515e5882d833517f93de6b2c00ee4a70a3c5d28c558be2bd7a24013514849", ts: 1797611435, from: "0x1f2f10d1c40777ae1da742455c65828ff36df387", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 174906, block: 26658440, type: "sell" },
     { hash: "0xd6a515e5882d833517f93de6b2c00ee4a70a3c5d28c558be2bd7a24013514849", ts: 1797611435, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x1f2f10d1c40777ae1da742455c65828ff36df387", amount: 174906, block: 26658440, type: "buy" },
@@ -65,54 +77,45 @@ const WHALE_TRANSFERS = [
     { hash: "0xa65b012b366e379399293b24bf14675cb775ff2939cf169c8c1518650dd6b158", ts: 1797550583, from: "0x95ef63fe9acc3e0bd5a44f4cd878ba730d93365f", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 164527, block: 26653390, type: "sell" },
     { hash: "0x7a39bf6e2250a3167ffe204c4a12a024b09bd3bdb427eb1ecccf041d09408b78", ts: 1797550547, from: "0xe41698520e4817b55c1841859a36847d50f0c82f", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 100031, block: 26653387, type: "sell" },
     { hash: "0x1bdc7d0e7f90ec84ee299d93d2bf5f5bb2c410e50347868d9ddb02ac7517ff8f", ts: 1797550223, from: "0xe41698520e4817b55c1841859a36847d50f0c82f", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 145238, block: 26653360, type: "sell" },
-    { hash: "0xb52240c596c7c016b98d0b30ecc0ad7f4431789bf5e4c992abd1c4430251bf22", ts: 1797549887, from: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 162914, block: 26653332, type: "sell" },
-    { hash: "0xaee3a00447ddc6c87f692eb6f2f9c35fbe3ede2bd6cdb6162db656453eff8a2a", ts: 1797539411, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", amount: 163589, block: 26652462, type: "buy" },
-    { hash: "0x26ab5fe75b569b269cb60fa37022bf66263cf7ca06eb9acf1dc1339592d586c4", ts: 1797539411, from: "0x1f2f10d1c40777ae1da742455c65828ff36df387", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 139093, block: 26652462, type: "sell" },
-    { hash: "0x26ab5fe75b569b269cb60fa37022bf66263cf7ca06eb9acf1dc1339592d586c4", ts: 1797539411, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x1f2f10d1c40777ae1da742455c65828ff36df387", amount: 139093, block: 26652462, type: "buy" },
-    { hash: "0xde724d03e512ecb8fcfdc857c3b884e3799a2ca246a6695631599300bccf697e", ts: 1797530423, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x51c72848c68a965f66fa7a88855f9f7784502a7f", amount: 194755, block: 26651716, type: "buy" },
-    { hash: "0x9b26e1b61d623f58420d71ed6f20cc49d81bbe9f728c4c4a2c9c0da1c8117828", ts: 1797529607, from: "0x000000000004444c5dc75cb358380d2e3de08a90", to: "0x95ef63fe9acc3e0bd5a44f4cd878ba730d93365f", amount: 164731, block: 26651648, type: "buy" },
-    { hash: "0x0c2d28da5267466caff0220267c78dec9444cd885dc9249e2fb55fc0b7561409", ts: 1797528491, from: "0x33ba873aa26b9c44c311e44bfd502dc7ad9cda8a", to: "0x0d0707963952f2fba59dd06f2b425ace40b492fe", amount: 1237500, block: 26651555, type: "transfer" }
+    { hash: "0xb52240c596c7c016b98d0b30ecc0ad7f4431789bf5e4c992abd1c4430251bf22", ts: 1797549887, from: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", to: "0x000000000004444c5dc75cb358380d2e3de08a90", amount: 162914, block: 26653332, type: "sell" }
 ];
 
 const WHALE_ACCUMULATORS = [
     { wallet: "0x58edf78281334335effa23101bbe3371b6a36a51", net: 78688622, received: 78688622, sent: 0, txs: 7 },
     { wallet: "0xab782bc7d4a2b306825de5a7730034f8f63ee1bc", net: 2413563, received: 2413563, sent: 0, txs: 2 },
-    { wallet: "0x0d0707963952f2fba59dd06f2b425ace40b492fe", net: 1237500, received: 1237500, sent: 0, txs: 1 },
-    { wallet: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", net: 830003, received: 992917, sent: 162914, txs: 7 },
+    { wallet: "0x8ca0a5d199f81775fc19da348828f2dc872eab44", net: 999626, received: 1162540, sent: 162914, txs: 8 },
     { wallet: "0x295fc34f1742c4e8bd1bfeb3711be567919fa72d", net: 509617, received: 509617, sent: 0, txs: 3 },
     { wallet: "0x051a038f87d765334405f2c0b64efa7e5a625d4f", net: 251507, received: 251507, sent: 0, txs: 1 },
-    { wallet: "0x5618ec2a0accfe92ea6c2b77676dee7342225797", net: 183285, received: 981775, sent: 798490, txs: 28 },
     { wallet: "0x69987be7ce4cc89d0e00e0b8fa652f10e22fce7c", net: 126575, received: 126575, sent: 0, txs: 1 },
     { wallet: "0x2cff890f0378a11913b6129b2e97417a2c302680", net: 102578, received: 102578, sent: 0, txs: 1 },
     { wallet: "0x77664634f36ecffc00045b25f0ad5f8a8512e702", net: 68493, received: 68493, sent: 0, txs: 1 },
+    { wallet: "0x5618ec2a0accfe92ea6c2b77676dee7342225797", net: 68135, received: 929760, sent: 861625, txs: 28 },
     { wallet: "0x5532d65385e664eef604976354608a9dc4d9ae7c", net: 25890, received: 25890, sent: 0, txs: 1 },
     { wallet: "0x2d3ad81db81a9c83688e63f97b5da9b931275ced", net: 24658, received: 24658, sent: 0, txs: 1 },
     { wallet: "0xa47c51e0dd4f045a5f5c4fbf291268255cc0cc05", net: 20274, received: 20274, sent: 0, txs: 1 },
     { wallet: "0x7cf626900639615d37676002acefa59630031669", net: 17808, received: 17808, sent: 0, txs: 1 },
     { wallet: "0xe1ca5878fedb5ff9ecc387bf947a32190554dac3", net: 15931, received: 15931, sent: 0, txs: 1 },
     { wallet: "0x6876550fd9563399ed60239de3cd5babc7a6ad6a", net: 13425, received: 13425, sent: 0, txs: 1 },
-    { wallet: "0x6f3f1c8909123a22e94d87f8efb373817bd05b4f", net: 5479, received: 5479, sent: 0, txs: 1 },
-    { wallet: "0xf631bebca82f2998c7ed085675a43a48c4bbb9fb", net: 4384, received: 4384, sent: 0, txs: 1 },
+    { wallet: "0x0faafa9fff76cd4d6dbf01d31d20dc7e75b6771a", net: 9178, received: 9178, sent: 0, txs: 1 },
+    { wallet: "0xd32c062c12c2d10bec0187dd334cc15e0367f9ac", net: 4611, received: 4611, sent: 0, txs: 10 },
     { wallet: "0x20bbc29e45e9c9f6ccf2c54dbc8763f625808c1a", net: 3288, received: 3288, sent: 0, txs: 1 },
     { wallet: "0xa87bd375287d7a32b957cffd2fa8080d99d34a2e", net: 3151, received: 3151, sent: 0, txs: 1 },
-    { wallet: "0x0dcfbef3099ee33265f8dd7f21ac7f72db9dc995", net: 3003, received: 168609, sent: 165606, txs: 2 },
-    { wallet: "0xd32c062c12c2d10bec0187dd334cc15e0367f9ac", net: 2484, received: 2484, sent: 0, txs: 10 },
     { wallet: "0x51bfaeb0c43be6e2a17d7e8ee5ea0f3e52ea6097", net: 2206, received: 2206, sent: 0, txs: 1 },
-    { wallet: "0xb8d80fa49f5a9a4b03f37f5d668f072a648a1583", net: 1657, received: 1657, sent: 0, txs: 1 },
     { wallet: "0x1ec97b855540f5495895868fea813ffc955ec714", net: 1644, received: 1644, sent: 0, txs: 1 },
     { wallet: "0x8e4a9eaf1d9f77251cb4d1a2403f623f4898afd6", net: 1370, received: 1370, sent: 0, txs: 1 },
     { wallet: "0xde93720d9e834a3f786839bc327746df8c1f3727", net: 822, received: 822, sent: 0, txs: 1 },
-    { wallet: "0xd9934e17ba7e6a415dfd87442df0b9b09f08af78", net: 411, received: 411, sent: 0, txs: 1 },
-    { wallet: "0xd4ecca8f08ac6fadaed2cb141637c95ee4c74d43", net: 411, received: 411, sent: 0, txs: 1 },
+    { wallet: "0x95ef63fe9acc3e0bd5a44f4cd878ba730d93365f", net: 626, received: 165153, sent: 164527, txs: 2 },
+    { wallet: "0x9e95a7b56d70cb5619a2811ecd79d2c190ae70a7", net: 411, received: 411, sent: 0, txs: 1 },
     { wallet: "0xcc282e2004428939ee5149a9e7872f0b4d5d5ec7", net: 396, received: 396, sent: 0, txs: 1 },
-    { wallet: "0x95ef63fe9acc3e0bd5a44f4cd878ba730d93365f", net: 204, received: 164731, sent: 164527, txs: 2 },
     { wallet: "0xc06ebbefd94032b85424d51906e2a335efae264b", net: 201, received: 201, sent: 0, txs: 1 },
+    { wallet: "0xd9934e17ba7e6a415dfd87442df0b9b09f08af78", net: 137, received: 137, sent: 0, txs: 1 },
     { wallet: "0x1b8574dd35db41fa8bce680bc7fd4f59edf89192", net: 137, received: 137, sent: 0, txs: 1 },
     { wallet: "0xa243d7d2e2e7984511331dbbf2cf3acfe7dccc96", net: 63, received: 3352, sent: 3289, txs: 2 },
     { wallet: "0xfee4e032551045618e9f672c6c56255d6fd5d9b0", net: 7, received: 7, sent: 0, txs: 1 },
-    { wallet: "0x1f2f10d1c40777ae1da742455c65828ff36df387", net: 0, received: 520878, sent: 520878, txs: 10 },
+    { wallet: "0x1f2f10d1c40777ae1da742455c65828ff36df387", net: 0, received: 498333, sent: 498333, txs: 10 },
+    { wallet: "0x57abcb90e4282d2db993fd2c7503870bf39376c6", net: 0, received: 1233659, sent: 1233659, txs: 2 },
+    { wallet: "0x5539000cd2838f1e6d58b2cf66dc6a7194555910", net: 0, received: 1233659, sent: 1233659, txs: 2 },
     { wallet: "0xc1c4a5c41b62989acdbb9a11bbab668158f5d481", net: 0, received: 2413563, sent: 2413563, txs: 4 },
-    { wallet: "0x9e95a7b56d70cb5619a2811ecd79d2c190ae70a7", net: 0, received: 411, sent: 411, txs: 2 },
     { wallet: "0xac09821000e851c0e668f25ce9342d18cc2d660d", net: 0, received: 317534, sent: 317534, txs: 3 },
     { wallet: "0x008df49980b9c15fbb70cc97d3c3ac97746c3d1d", net: 0, received: 317534, sent: 317534, txs: 2 },
     { wallet: "0x98111182a44fa7d99efc0b967f9db154fb8e931c", net: 0, received: 7, sent: 7, txs: 2 },
@@ -124,7 +127,10 @@ const WHALE_ACCUMULATORS = [
     { wallet: "0x90f38c7159f3463b8f921eb7115f480ea9880b7d", net: 0, received: 102740, sent: 102740, txs: 3 },
     { wallet: "0x8f10b468b06c6fd214b65f87778827f7d113f996", net: 0, received: 97860, sent: 97860, txs: 2 },
     { wallet: "0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae", net: 0, received: 100267, sent: 100267, txs: 4 },
-    { wallet: "0x66a9893cc07d91d95644aedd05d03f95e1dba8af", net: 0, received: 143836, sent: 143836, txs: 2 }
+    { wallet: "0x66a9893cc07d91d95644aedd05d03f95e1dba8af", net: 0, received: 143836, sent: 143836, txs: 2 },
+    { wallet: "0x006d0e0d006109f0020f3050000a713780b7b000", net: 0, received: 143836, sent: 143836, txs: 2 },
+    { wallet: "0x7764c8727dab012fce187df0736dab2b00ef691c", net: 0, received: 9863, sent: 9863, txs: 3 },
+    { wallet: "0x005f9baf886ee6ef143d063bf025df5faf1facac", net: 0, received: 27397, sent: 27397, txs: 2 }
 ];
 
 const WHALE_LABELS = {
