@@ -1,10 +1,43 @@
 // INX Whale Swap History
 // Source: Etherscan V2 — whale DEX swaps (≥100K INX) since TGE (Jan 30 2026)
-// Auto-refreshed every 6h via GitHub Actions | Updated: December 27, 2026 at 10:34 PM UTC
+// Auto-refreshed every 6h via GitHub Actions | Updated: December 28, 2026 at 07:11 AM UTC
 
-const TRADES_LAST_UPDATED = "December 27, 2026 at 10:34 PM UTC";
+const TRADES_LAST_UPDATED = "December 28, 2026 at 07:11 AM UTC";
 
 const TRADES_HISTORY = [
+  { hash: "0xb78d76bcbbbd0a253bd5e7018331ed1a49fba4663baf54536c6b2ed36b9b7459", ts: 1798441871, type: "transfer", inx: 127612 },
+  { hash: "0xc1181ed849be1934b5643aa227ff065794b5c8d099dcac69a71ae24d79437716", ts: 1798441823, type: "sell", inx: 127610 },
+  { hash: "0x5386d2384e7bbc72323ef10ce611ace8f68b828f348df47e60b5faf3eb787610", ts: 1798441811, type: "sell", inx: 206987 },
+  { hash: "0x11bde59374a65b1584977f3f60ed5d74735d5260e7efbe92d966811fc80a850d", ts: 1798440995, type: "buy", inx: 114400 },
+  { hash: "0x6311cd17ed10c3969628a3fb009ecc36d185643df75800d21676b92626f15008", ts: 1798440383, type: "buy", inx: 177595 },
+  { hash: "0x5ef22db3ab4296a908e1e4442e61acd2f8d3bb8f2b03bcac88c04741b02301a5", ts: 1798439951, type: "buy", inx: 113085 },
+  { hash: "0x18e27f1680feefa04d1e778e8cbf860a437c48661b2f0d3a4b17f0695ca7a650", ts: 1798435043, type: "transfer", inx: 287671 },
+  { hash: "0xad6e68a87234b459fe2c36b6f232cec20f45ee5553589140e1ff6df513891c8a", ts: 1798432955, type: "sell", inx: 178595 },
+  { hash: "0xc8ca307c20c385545ab37254abf852a62842a60e9cb7a18a7913324925f7d6d1", ts: 1798432091, type: "sell", inx: 177982 },
+  { hash: "0xf8b769a58515a2f5abd3dd3dc77e088950b29a238f9f6a31b5dbf99ec13f3d1a", ts: 1798432091, type: "transfer", inx: 4296528 },
+  { hash: "0x6968c96c6681c9d31c1fbdac6ca930feb80dc897904c0ff42e7a5f0389784108", ts: 1798431491, type: "sell", inx: 177163 },
+  { hash: "0x3893e41adb582f294f5477b1d8991e49d84df834e2372018e2b7ebb8384fbcfe", ts: 1798431407, type: "sell", inx: 176557 },
+  { hash: "0x348cf6948e42acc3243f052a30a468547b01f2c21939f3faa3d62c515e3f585e", ts: 1798426295, type: "sell", inx: 278236 },
+  { hash: "0x56ed636f5f6b6cfa95bf8cdeb621a7b62aa266549a1ffc5b4360ed4004977503", ts: 1798424495, type: "sell", inx: 174809 },
+  { hash: "0xca5534e6e1f6f84aefd13edcb06c73c4957cee9925398a2fc6846a472de7c8ee", ts: 1798422887, type: "sell", inx: 174031 },
+  { hash: "0xf32a3fcfa8ad1da1d0383fc11d45abadbc05626f19e9f4e032d942473dba826e", ts: 1798422743, type: "sell", inx: 104905 },
+  { hash: "0x4938d27fe9283681ff4ce90a9ea7ea5b3ae304130d0e0847070a8611db32d3a8", ts: 1798418831, type: "buy", inx: 111363 },
+  { hash: "0x8997fc542e3a7ec60fecf2b6620fc816421aaf1530ebede26f54a6d2a8c3d264", ts: 1798417235, type: "buy", inx: 113115 },
+  { hash: "0x14c7123835634478ea1ca347355f8fb94ecf4f053c756ade491314f36e83929c", ts: 1798415279, type: "transfer", inx: 127612 },
+  { hash: "0x4f1f8f05c2f6aecd006ccc172adc581825e3f67aaf288cc330425c8c937e5b7e", ts: 1798415255, type: "sell", inx: 127610 },
+  { hash: "0xb494da41ac7c13615a20ab56c0843780e53c94e6ef268e5086ff273b19284e72", ts: 1798415243, type: "sell", inx: 139245 },
+  { hash: "0xad0cb46e21ad3e279013ba3c224347cb577bcf959824aa196c9f9377ff40d202", ts: 1798415231, type: "sell", inx: 136173 },
+  { hash: "0x9fb29fc543ac99f0002b3256ab3f2831c80471a81cd7f6022d3e6f8b05994578", ts: 1798414403, type: "sell", inx: 172826 },
+  { hash: "0x81cbcb5f2255827c3f6d7ef825ef3363039692e2c99db7b6a3da68b381b093b4", ts: 1798414355, type: "sell", inx: 172061 },
+  { hash: "0x6b44aa0fc4a07d0d47d05d2eb898be7f533610e3ed53fb6fc9f57c0bf95af5e9", ts: 1798414223, type: "sell", inx: 171129 },
+  { hash: "0x32e1de87d54294ad05b90c9fdbcb44d61b6f3730d59e5188f3db83033424aa26", ts: 1798413983, type: "sell", inx: 197675 },
+  { hash: "0xdf26e0be9ff9aac1f73a57bb6f4f49aa023a6da8dd0b9d7a4ae56c5878379e31", ts: 1798412819, type: "transfer", inx: 164384 },
+  { hash: "0xe76462ddea17473cc34ebcc8cb07abe14410da1f80ac7a0af01b7edb3d328bd4", ts: 1798411031, type: "transfer", inx: 1237333 },
+  { hash: "0xf1f4ec64231390f93209e8f4c96ba23af9247d61c19c0351019a077e372f3675", ts: 1798410971, type: "transfer", inx: 1237333 },
+  { hash: "0xf8527ab324181ffad25d436a7d9147675de83efabe43b6b14dd9ddac2fa3fe9c", ts: 1798410959, type: "transfer", inx: 127612 },
+  { hash: "0xaf940cc5cf1351a6a41f77bdea1012e898ad0769e60ff563a5baab5fa5b788fc", ts: 1798410923, type: "sell", inx: 127610 },
+  { hash: "0xa7d8601faa740fa58a7030b74ef04656d5cad4cccbacbe624c6d2a35993cfb0b", ts: 1798410911, type: "sell", inx: 367818 },
+  { hash: "0x4d0f66aabe2c6291ead9fe9830983b7d680fd94b42cfd2f28b33d949165b94eb", ts: 1798410851, type: "sell", inx: 167151 },
   { hash: "0x612f7f194bf5d7d8ad5fdb53097f3516594609262c9270576233927245622b01", ts: 1798410479, type: "transfer", inx: 1778566 },
   { hash: "0x517c8ba762f8b65eb279231d7250c135d53eb33e40ab224510f30fdae58af013", ts: 1798408811, type: "transfer", inx: 594813 },
   { hash: "0x55d5216131d282f78609d94db4faefb05b65d5e5f5b8713dad882dcd1d90c683", ts: 1798405679, type: "sell", inx: 168461 },
@@ -194,24 +227,5 @@ const TRADES_HISTORY = [
   { hash: "0xc2d2bc7e07f855e83f88a0236ac9b3c2bade785882eceb9ed8a98fc659443567", ts: 1798122839, type: "sell", inx: 103290 },
   { hash: "0x3e345ffcde342b6d1f89b3d5b4b87932e6f0d7f1623c8c62ccd336f511e90073", ts: 1798122599, type: "buy", inx: 150897 },
   { hash: "0x7458920eacf509f46a2b046ef1f29e1ac10ae943bd67d66f9ce827cbc0a009a0", ts: 1798122575, type: "buy", inx: 151379 },
-  { hash: "0xfc16e4011d3d81d5aff84cbe67f90be889e2a352e1a49a179392c7c4ef97728f", ts: 1798122059, type: "buy", inx: 142713 },
-  { hash: "0xebac1a8a0bb1840517fc1470ba8bd4df1d78b642c4c0ab3328a1851585847bd5", ts: 1798118159, type: "buy", inx: 152479 },
-  { hash: "0x85879e009d591bfebaedc79bcb8bfffffda10851a386944ec7d3ca03f92d24b1", ts: 1798113923, type: "transfer", inx: 394674 },
-  { hash: "0xc47ec2b303d2e173f7f83a6f698198f4bdebcb440a43f47bbb235658addc9d80", ts: 1798111607, type: "buy", inx: 152968 },
-  { hash: "0xa8cdb6fc7b55862d02ed1ccaa2c203bf1563d11b885151b1497cec0e93086f67", ts: 1798111463, type: "buy", inx: 153543 },
-  { hash: "0xe972b1943204f06fc52f393937ca42e78e9852cb227e18d524f7dad26f1a3da6", ts: 1798111463, type: "sell", inx: 137612 },
-  { hash: "0xb1db40a991b550763f51d7fc09459c4fdc9204c848958d494ff1c0968bd4a38f", ts: 1798111163, type: "buy", inx: 154398 },
-  { hash: "0xf6812462825a07d850ea0e975fd589de47699516579be3831adcec756a8387e5", ts: 1798110407, type: "sell", inx: 218468 },
-  { hash: "0x1a8c7dc83f6f2943a8da2ce282a87d2f48006dd19b3e54a8824d195601cfda54", ts: 1798108871, type: "transfer", inx: 144658 },
-  { hash: "0x73b3a0fc7ec1315f556a34a95603b3839e058f85ae9e91cf6be2bce8447d8d45", ts: 1798107515, type: "sell", inx: 152901 },
-  { hash: "0x92194aa84482b77eab9067ee0cf42e6298887dd6eb0ebff9ae90d68d14f93612", ts: 1798102343, type: "buy", inx: 428792 },
-  { hash: "0xd2250f08e5421178e1acb2946615654196cd7e59cc7be110bc54eb8efbb3abc6", ts: 1798102091, type: "buy", inx: 153451 },
-  { hash: "0x6b1e1be0eebec36efcd7d38b2c9c31cdd0698eba9dd9ff6dbf05542b69e320e6", ts: 1798098767, type: "transfer", inx: 1508061 },
-  { hash: "0x5c3e1ab2ddf822a824acd78db56ffc0c7ae76c56d5fe876f7e1d12e5bd64fd44", ts: 1798097675, type: "transfer", inx: 1508061 },
-  { hash: "0xdb640ba81d7cce1c7771e1e22913b0b10e901dacfce18aded2e77d7c97dde8da", ts: 1798097387, type: "buy", inx: 154359 },
-  { hash: "0x898e89c32d63209282f160e7d20283dc93cfa91d330a48f6847c4a40a5e161c5", ts: 1798097351, type: "buy", inx: 155169 },
-  { hash: "0x5aec023835e60576e6a0579af1958df61d573cafbcde60a22818e68d6366bea5", ts: 1798096811, type: "buy", inx: 155671 },
-  { hash: "0x1c77942d2a537b7bcea60e58220d485d8186ce714c552a6dcfd69b04e3dd4545", ts: 1798090943, type: "buy", inx: 331826 },
-  { hash: "0xbb25d590767f3da3946712793de4e736f4771192be81c3674d6a9262f9813ab1", ts: 1798085987, type: "transfer", inx: 986301 },
-  { hash: "0x237435b2d8ea5db3d6e7f73da526bb629fed0055043cff0bbf71d79b7bcd1e0c", ts: 1798085807, type: "transfer", inx: 657534 }
+  { hash: "0xfc16e4011d3d81d5aff84cbe67f90be889e2a352e1a49a179392c7c4ef97728f", ts: 1798122059, type: "buy", inx: 142713 }
 ];
